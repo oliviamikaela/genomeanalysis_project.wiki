@@ -2,9 +2,13 @@
 
 **Data management**
 
+_Structure of folder_
+
 genomeanalysis_project 
 
-raw_data
+-Codes %Folder containing codes and scripts
+
+-raw_data %Folder containing soft links to the raw data
 
 README.md
 
