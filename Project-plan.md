@@ -1,4 +1,4 @@
-**Aim of the project ** 
+*Aim of the project * 
 
 **Data management **
 
