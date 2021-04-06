@@ -1,6 +1,6 @@
-# Project plan 
+**Aim of the project ** 
 
-# # Data management 
+**Data management **
 
 genomeanalysis_project 
 
