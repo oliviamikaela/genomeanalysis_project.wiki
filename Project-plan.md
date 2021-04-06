@@ -1,15 +1,19 @@
 **Aim of the project** 
 
-**Data management**
+**Analyse**
 
-_Structure of folder_
+**Time planning**
 
-genomeanalysis_project 
+**Data management organization**
 
--Codes %Folder containing codes and scripts
+_Structure of folder genomeanalysis_project_
 
--raw_data %Folder containing soft links to the raw data
-
-README.md
+- codes % Folder containing codes and scripts
+  - README.md
+  - small_commands.txt
+- raw_data % Folder containing soft links to the raw data
+  - genomics_data
+  - transcriptomics_data 
+- README.md
 
 
