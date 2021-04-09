@@ -1,19 +1,19 @@
 ## Aim of the project
 
 ## Analyse
+**Genome assembly with PacBio reads.**
+
+**Assembly evaluation.**
+
+**Structural and functional annotation.**
+
+**Synteny comparison with a closely related genome.**
+
 **Reads preprocessing: trimming + quality check (beforeand after)**
 
-**Metagenome assembly.**
+**RNA-Seq reads alignment against the assembled genome.**
 
-**Binning.**
-
-**Quality check of assembly and bins.**
-
-**Basic phylogenetic placement of bins (Taxonomic ID).**
-
-**Functional annotation**
-
-**Analysis of activity (expression level) of differentbins.**
+**Differential expression analysis between rich medium and heat-inactivated serum conditions.**
 
 
 ## Time planning
