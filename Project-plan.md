@@ -46,6 +46,7 @@ _Structure of folder genomeanalysis_project_
 
 - analyses
   - 01_genome_assembly
+  - 02_quality_check_RNA
 - codes % Folder containing codes and scripts
   - README.md
   - small_commands.txt
