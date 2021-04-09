@@ -44,6 +44,8 @@ Softwere: Htseq (paired-end reads ~ 2-7 h, 1 core) (single reads < 10 min, 1 cor
 
 _Structure of folder genomeanalysis_project_
 
+- analyses
+  - 01_genome_assembly
 - codes % Folder containing codes and scripts
   - README.md
   - small_commands.txt
