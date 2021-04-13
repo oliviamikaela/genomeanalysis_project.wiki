@@ -8,23 +8,27 @@ In the article _RNA-seq and Tn-seq reveal fitness determinants of vancomycin-res
 
 Software: Canu (5h, 1 core)
 
-Canu is designed for long read- sequencing technologies. (questions page 29.). For this step no need for trimming. 
+Canu is designed for long read- sequencing technologies. (questions to answere page 29.). For this step no need for trimming. 
+
 
 **Assembly evaluation.**
 
 Softwere: Quast (15min, 1 core)  
 
-Quast will evaluate how good the newly assembled genome are. (questions page 30.) 
+Quast will evaluate how good the newly assembled genome are. (questions to answere page 30.) 
+
 
 **Structural and functional annotation.**
 
 Softwere for annotation: Prokka (5min 1core)
 
+The softwere combines both structural and functional annnotation. It predicts and identify genetic ellements encoded in the genome. (questions on p 34.) 
 
 
 **Synteny comparison with a closely related genome.**
 
 Softwere: Blastn
+
 
 **Reads preprocessing: trimming + quality check (beforeand after)**
 
@@ -39,19 +43,39 @@ Softwere for preprocessing: Trimmomatic (50min per file, 1 core)
 
 Trimmomatic used to crop, trim  and remove adapters from data. For this we've already given trimmed data but will need to do it for one specific sample. (Used for illumina sequences to to trim and crop data as well as remove adapters.) 
 
+
 **RNA-Seq reads alignment against the assembled genome.**
 
 Aligner softwere: BWA (paired end reads 30min 1 core) (single reads 15min 1 core) 
 
-Mapping RNA agains assembled genome
+Mapping RNA agains assembled genome. (Questions on page 36) 
+
 
 **Differential expression analysis between rich medium and heat-inactivated serum conditions.**
 
 Softwere: Htseq (paired-end reads ~ 2-7 h, 1 core) (single reads < 10 min, 1 core)
 
-## Time planning
 
 ## Checkpoints
+
+In order for the project to finish on time the following chechpoints are to be met. Each date is followed by a list of what should be met before the date in question.
+
+**15/4**
+- Genome assembly 
+- Assembly evaluatiion of the genome 
+- Structural and functional annotation 
+- Some RNA seq preprocessing 
+
+**28/4**
+- Synteny comparison 
+- All RNA pre-processing 
+- Started with the RNA-seq alignment agains the assembled genome 
+
+**4/5**
+- All done with RNA-seq alignment agains the assembled genome
+- Done with Differential expression analysis
+- Done woth all types of analyses
+
 
 ## Data management organization
 
