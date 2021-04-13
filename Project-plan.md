@@ -6,17 +6,21 @@ In the article _RNA-seq and Tn-seq reveal fitness determinants of vancomycin-res
 ## Analyse
 **Genome assembly with PacBio reads.**
 
-Software: Canu (5h, 1 core) 
+Software: Canu (5h, 1 core)
 
-For this step no need for trimming. 
+Canu is designed for long read- sequencing technologies. (questions page 29.). For this step no need for trimming. 
 
 **Assembly evaluation.**
 
 Softwere: Quast (15min, 1 core)  
 
+Quast will evaluate how good the newly assembled genome are. (questions page 30.) 
+
 **Structural and functional annotation.**
 
 Softwere for annotation: Prokka (5min 1core)
+
+
 
 **Synteny comparison with a closely related genome.**
 
@@ -26,9 +30,14 @@ Softwere: Blastn
 
 Softwere for reads and quality control: FastQC (time?) 
 
+FastQC checks the quality contol of short reads. Generates a report where it can be seen if there is a problem with the data. Done for transcriptomics RNA data for BH and Serum of paired reads. [insert report from FATSQC reads down below]
+
+- FastQC for RNA-Seq_BH 
+- FastQC for RNA-Seq-Serum 
+ 
 Softwere for preprocessing: Trimmomatic (50min per file, 1 core)
 
-Used for illumina sequences to to trim and crop data as well as remove adapters. 
+Trimmomatic used to crop, trim  and remove adapters from data. For this we've already given trimmed data but will need to do it for one specific sample. (Used for illumina sequences to to trim and crop data as well as remove adapters.) 
 
 **RNA-Seq reads alignment against the assembled genome.**
 
