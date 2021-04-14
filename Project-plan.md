@@ -27,7 +27,7 @@ The softwere combines both structural and functional annnotation. It predicts an
 
 **Synteny comparison with a closely related genome.**
 
-Softwere: Blastn
+Softwere: Blastn (1core 15min)
 
 
 **Reads preprocessing: trimming + quality check (beforeand after)**
@@ -62,7 +62,7 @@ In order for the project to finish on time the following chechpoints are to be m
 
 **15/4**
 - Genome assembly 
-- Assembly evaluatiion of the genome 
+- Assembly evaluation of the genome 
 - Structural and functional annotation 
 - Some RNA seq preprocessing 
 
@@ -74,7 +74,7 @@ In order for the project to finish on time the following chechpoints are to be m
 **4/5**
 - All done with RNA-seq alignment agains the assembled genome
 - Done with Differential expression analysis
-- Done woth all types of analyses
+- Done with all types of analyses
 
 
 ## Data management organization
@@ -84,9 +84,13 @@ _Structure of folder genomeanalysis_project_
 - analyses
   - 01_genome_assembly
   - 02_quality_check_RNA
+  - 03_assembly_evaluation
+  - 04_struc_func_anno
+  - 05_synteny
 - codes % Folder containing codes and scripts
   - README.md
   - small_commands.txt
+  -additional sh of sbatch job for the analyses
 - raw_data % Folder containing soft links to the raw data
   - genomics_data
     - Illumina
@@ -98,6 +102,8 @@ _Structure of folder genomeanalysis_project_
     - Tn-Seq_BHI  
     - Tn-Seq_HSerum  
     - Tn-Seq_Serum
+  - ref_genome 
+  - related_genome
 - README.md
 
 
