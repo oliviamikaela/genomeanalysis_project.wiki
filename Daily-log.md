@@ -25,6 +25,6 @@
 - Downloaded related genome (Enterococcus faecalis) from NCBI command in small_commands.txt
 - Ran synteny for related specie compared to assembled genome _script:_ 05_syneny.sh
 - RNA preprocessing with Fastqc for serum and BH RNA sequences. _script:_02_quality_control_RNA_serum.sh  02_quality_control_RNA_BH.sh  
-- **Next time:** Check preprocesssing result
+- **Next time:** Check preprocesssing result, add to Project plan from Linneas comments. 
 
  
