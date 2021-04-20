@@ -27,4 +27,9 @@
 - RNA preprocessing with Fastqc for serum and BH RNA sequences. _script:_02_quality_control_RNA_serum.sh  02_quality_control_RNA_BH.sh  
 - **Next time:** Check preprocesssing result, add to Project plan from Linneas comments. 
 
+**20-04-2020**
+- Ran trimmomatic on one sequnece from BH raw_data trim_paired_ERR1797972_pass_1 and trim_paired_ERR1797972_pass_2 with script: _06_preprocessing_RNA.sh_
+- Ran fast qc check on trimmomatic data output script: _07_preprocessing_check_quality.sh_ 
+
+
  
