@@ -87,6 +87,9 @@ _Structure of folder genomeanalysis_project_
   - 03_assembly_evaluation
   - 04_struc_func_anno
   - 05_synteny
+  - 06_preprocessing_RNA
+  - 07_preprocessing_check_quality
+
 - codes % Folder containing codes and scripts
   - README.md
   - small_commands.txt
