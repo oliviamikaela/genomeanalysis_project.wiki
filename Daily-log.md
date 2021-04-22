@@ -32,4 +32,5 @@
 - Ran fast qc check on trimmomatic data output script: _07_preprocessing_check_quality.sh_ 
 
 
- 
+ **22-04-2021**
+- Result from RNa check quality BH missses result from the file ending with 72. Went back into the script _ 02_quality_control_RNA_BH.sh _ amd found some extra spaces which might be the source of the error. Removed the spaces and added /BH to get the result in the correct analyse folder. Removed the old result from analyse folder (exist locally on computer if needed again). Ran it again.   
