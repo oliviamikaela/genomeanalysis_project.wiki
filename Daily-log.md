@@ -1,3 +1,6 @@
+**Project part status**
+
+
 **06-04-2021**
 - Started project plan 
 - Set up folders in uppmax and softlinked raw data files 
@@ -37,6 +40,6 @@
 
 - Result from RNA check quality serum misses resuslt from files ending with 70. 71 pass 1. Went back into script 02_quality_control_RNA_serum.sh. Found extra spaces and an flag of -c for both 70 and 71 seqs. Removed spaces and - c flag. Removed the old outputs (still exist locally if needed acess) from ananlyse folder. Ran it again. Ok, all files there. Copied them to local computer. Looked at them. Quality is good.  
 
--(Note: Since the quality of them is good already no need for trimming all of them. The trimmed one is also good) 
+- (Note: Since the quality of them is good already no need for trimming all of them. The trimmed one is also good) 
 
 - **Next time:** start next step according to project plan. Solve github log in issue and upload the new codes to github.  
