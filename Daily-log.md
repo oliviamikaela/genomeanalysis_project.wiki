@@ -1,5 +1,11 @@
 **Project part status**
-
+- Genome assembly 01: DONE
+- Assembly evaluation of the genome: DONE Left: process result
+- Structural and functional annotation: DONE Left: process result 
+- RNA seq preprocessing (trimmomaatic and fastqc) DONE, result ok!
+- Synteny comparison: DONE Left: process result 
+-  RNA-seq alignment agains the assembled genome: Not started  
+- Differential expression analysis: Not started 
 
 **06-04-2021**
 - Started project plan 
