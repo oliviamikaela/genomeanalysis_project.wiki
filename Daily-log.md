@@ -33,4 +33,6 @@
 
 
  **22-04-2021**
-- Result from RNa check quality BH missses result from the file ending with 72. Went back into the script _ 02_quality_control_RNA_BH.sh _ amd found some extra spaces which might be the source of the error. Removed the spaces and added /BH to get the result in the correct analyse folder. Removed the old result from analyse folder (exist locally on computer if needed again). Ran it again.   
+- Result from RNa check quality BH missses result from the file ending with 72. Went back into the script _ 02_quality_control_RNA_BH.sh _ amd found some extra spaces which might be the source of the error. Removed the spaces and added /BH to get the result in the correct analyse folder. Removed the old result from analyse folder (exist locally on computer if needed again). Ran it again. Ok, all files there. 
+- Result from RNA check quality serum misses resuslt from files ending with 70. 71 pass 1. Went back into script 02_quality_control_RNA_serum.sh. Found extra spaces and an flag of -c for both 70 and 71 seqs. Removed spaces and - c flag. Removed the old outputs (still exist locally if needed acess) from ananlyse folder. Ran it again.    
+-   
