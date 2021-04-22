@@ -29,10 +29,14 @@
 
 **20-04-2020**
 - Ran trimmomatic on one sequnece from BH raw_data trim_paired_ERR1797972_pass_1 and trim_paired_ERR1797972_pass_2 with script: _06_preprocessing_RNA.sh_
-- Ran fast qc check on trimmomatic data output script: _07_preprocessing_check_quality.sh_ 
+- Ran fast qc check on trimmomatic data output script: _07_preprocessing_check_quality.sh_. Copied result to local computer. Quality is good. 
 
 
  **22-04-2021**
-- Result from RNa check quality BH missses result from the file ending with 72. Went back into the script _ 02_quality_control_RNA_BH.sh _ amd found some extra spaces which might be the source of the error. Removed the spaces and added /BH to get the result in the correct analyse folder. Removed the old result from analyse folder (exist locally on computer if needed again). Ran it again. Ok, all files there. 
-- Result from RNA check quality serum misses resuslt from files ending with 70. 71 pass 1. Went back into script 02_quality_control_RNA_serum.sh. Found extra spaces and an flag of -c for both 70 and 71 seqs. Removed spaces and - c flag. Removed the old outputs (still exist locally if needed acess) from ananlyse folder. Ran it again.    
--   
+- Result from RNa check quality BH missses result from the file ending with 72. Went back into the script _ 02_quality_control_RNA_BH.sh _ amd found some extra spaces which might be the source of the error. Removed the spaces and added /BH to get the result in the correct analyse folder. Removed the old result from analyse folder (exist locally on computer if needed again). Ran it again. Ok, all files there. Copied them to local computer. Had a look at them. Quality is good. 
+
+- Result from RNA check quality serum misses resuslt from files ending with 70. 71 pass 1. Went back into script 02_quality_control_RNA_serum.sh. Found extra spaces and an flag of -c for both 70 and 71 seqs. Removed spaces and - c flag. Removed the old outputs (still exist locally if needed acess) from ananlyse folder. Ran it again. Ok, all files there. Copied them to local computer. Looked at them. Quality is good.  
+
+-(Note: Since the quality of them is good already no need for trimming all of them. The trimmed one is also good) 
+
+- **Next time:** start next step according to project plan. Solve github log in issue and upload the new codes to github.  
