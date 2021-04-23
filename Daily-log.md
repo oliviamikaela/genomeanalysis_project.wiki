@@ -4,7 +4,7 @@
 - Structural and functional annotation: DONE Left: process result 
 - RNA seq preprocessing (trimmomaatic and fastqc) DONE, result ok!
 - Synteny comparison: DONE Left: process result 
--  RNA-seq alignment agains the assembled genome: Not started  
+-  RNA-seq alignment agains the assembled genome: Running script Left: process result  
 - Differential expression analysis: Not started 
 
 **06-04-2021**
