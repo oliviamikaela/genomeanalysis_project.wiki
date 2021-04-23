@@ -48,4 +48,8 @@
 
 - (Note: Since the quality of them is good already no need for trimming all of them. The trimmed one is also good) 
 
-- **Next time:** start next step according to project plan. Solve github log in issue and upload the new codes to github.  
+- **Next time:** start next step according to project plan. Solve github log in issue and upload the new codes to github. 
+
+**24-04-2021**
+- Wrote script for RNA alignmend aganist assembled genome. TWo script one for BH one for serum. One script called 08_prequel, had to be run first to get index to be able to run BWA. 
+- Note: Choose aln and sampe since we had illumina seq of lenght around 100bp. Amd it said in instruction BWA backtrack is for illumina, uses command aln/same/samse. And sampe is for paired reads.  
