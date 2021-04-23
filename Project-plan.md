@@ -90,10 +90,10 @@ _Structure of folder genomeanalysis_project_
   - 06_preprocessing_RNA
   - 07_preprocessing_check_quality
   - 08_RNA_alg_assem_geno
-   - BH_bwa_aln
-   - BH_bwa_sampe
-   - serum_bwa_aln
-   - serum_bwa_sampe
+    - BH_bwa_aln
+    - BH_bwa_sampe
+    - serum_bwa_aln
+    - serum_bwa_sampe
 
 - codes % Folder containing codes and scripts
   - README.md
