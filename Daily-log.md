@@ -4,8 +4,10 @@
 - Structural and functional annotation: DONE Left: process result 
 - RNA seq preprocessing (trimmomaatic and fastqc) DONE, result ok!
 - Synteny comparison: DONE Left: process result 
--  RNA-seq alignment agains the assembled genome: Running script Left: process result  
-- Differential expression analysis: Not started 
+-  RNA-seq alignment agains the assembled genome: DONE: Left: process result  
+- Differential expression analysis: Not started
+  - Htqseq: Script running
+  - dtseq: Not started  
 
 **06-04-2021**
 - Started project plan 
@@ -53,3 +55,10 @@
 **24-04-2021**
 - Wrote script for RNA alignmend aganist assembled genome. TWo script one for BH one for serum. One script called 08_prequel, had to be run first to get index to be able to run BWA. 
 - Note: Choose aln and sampe since we had illumina seq of lenght around 100bp. Amd it said in instruction BWA backtrack is for illumina, uses command aln/same/samse. And sampe is for paired reads.  
+
+**28-04-2021**
+- Changed the bwa script (08) to pipe the output to bam files with samtools sort since the memory ran out when used sam files instead. Now it worked. 
+
+- Wrote script for htseq part of Differental expression analysis, script are numbered 09. Note: Uses flag -r pos in htseq command becasue  samtools is by default sortered after coordinates. Used samtools index before htseq otherwise got error that index was missing.
+
+- **Next time:** check output of htseq, write script for dtseq.  
