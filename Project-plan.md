@@ -94,6 +94,8 @@ _Structure of folder genomeanalysis_project_
     - BH_bwa_sampe
     - serum_bwa_aln
     - serum_bwa_sampe
+  - 09_htseq
+  - 10_deseq
 
 - codes % Folder containing codes and scripts
   - README.md
