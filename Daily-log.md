@@ -6,8 +6,8 @@
 - Synteny comparison: DONE Left: process result 
 -  RNA-seq alignment agains the assembled genome: DONE: Left: process result  
 - Differential expression analysis: Not started
-  - Htqseq: Script running
-  - dtseq: Not started  
+  - Htqseq: DONE: Left: process result 
+  - dtseq: Script working. Left: Finish up filtering and plots. 
 
 **06-04-2021**
 - Started project plan 
