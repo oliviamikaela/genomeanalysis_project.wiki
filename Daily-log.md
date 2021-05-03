@@ -62,3 +62,13 @@
 - Wrote script for htseq part of Differental expression analysis, script are numbered 09. Note: Uses flag -r pos in htseq command becasue  samtools is by default sortered after coordinates. Used samtools index before htseq otherwise got error that index was missing.
 
 - **Next time:** check output of htseq, write script for dtseq.  
+
+**1 & 2-04-2021**
+- Realised missed serum seq 71 in 08_RNA_serum script. So intead of doning everything over again I wrote two addidtional scripts 08_2 and 09_2 that does bwa and htseq on seq71. Ran the scprits and got the correct outputs. 
+
+- Note: In bwa script uses the flad -i ID to include the gene IDs, so get both predicted and actual genes. If used used names wouldn't have gotten the prediced genes. 
+
+**03-05-2021**
+- Wrote script for dseq part of differental expression analyse and ran it. 
+- **Next time:** Think about what cut of pvalues and fold change to have, try some diffrent ones. Interpret result and compare with article. Make plots to be able to show in the presentation. 
+
