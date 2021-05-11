@@ -3,6 +3,10 @@ The aim of this project is to re-analyse the data of article 1 and re-evaluate t
 
 In the article _RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resisant Enterococcus faecium durig growth in human serum_. The bacteria _E. faecium_ is a commensial, found in the gut, and are often the cause of bloodstream infection in hozpitalized patients. A big problem is it has developed resistance to multiple antibiotics. How the bacteria grow by which mechanism has previosly not been studied. The goal of the article is to find and identify which genes contribute to the growth of _E. faecium_ in human blood.
 
+## Hypotesis and goals for the project 
+- My hypothesis is that I will get similar result to the ones in the article, probably not the exact same numbers but in the same area of numbers. 
+- My goal for this project is to gain a better understanding on how this types of ananlyse piplelines are done and gain further knowledge about the topics we have gone over in the lectures. 
+
 ## Analyse
 **Genome assembly with PacBio reads.**
 
