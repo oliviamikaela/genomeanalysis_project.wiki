@@ -72,3 +72,7 @@
 - Wrote script for dseq part of differental expression analyse and ran it. 
 - **Next time:** Think about what cut of pvalues and fold change to have, try some diffrent ones. Interpret result and compare with article. Make plots to be able to show in the presentation. 
 
+**11-05-2021**
+- Added an MAplot to the 10_deseq script. 
+- started writing the discussion for the annalyses. 
+- **Next time:** Finish the discussion points in the report and start with the presentation. 
