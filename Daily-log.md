@@ -76,3 +76,8 @@
 - Added an MAplot to the 10_deseq script. 
 - started writing the discussion for the annalyses. 
 - **Next time:** Finish the discussion points in the report and start with the presentation. 
+
+**17-05-2021**
+- Downloaded new ref genome to use the same as they did in the article. Prevoius have used ref genome from diffrent stand. https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/750/885/GCF_001750885.1_ASM175088v1/GCF_001750885.1_ASM175088v1_cds_from_genomic.fna.gz
+- Redid the quast script. Named in X and put result in X. 
+- Wrote more on the report. 
