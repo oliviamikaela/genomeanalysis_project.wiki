@@ -26,7 +26,13 @@ To evaluate the result, one could compare annotation of the assembly to an annot
 
 
 ## Synteny comparison with a closely related genome.
+Blastn was done with the genome assembly against a close relative. The specie relative was chosen by looking at the taxonomy browser for a specie close to Enterococcus faecium, the specie Enterococcus faecalis was chosen (NCBI taxonomy browser). 
+Looking at the result from blastn shows several sequence matches ranging between 70 to 100% identity. The e value is 0 which is good since one want to have as low e value as possible. And most of the matches are for contig 1.  A reason for this could be that contig 1 is the longest sequence and therefor will have more matches. 
 
+Ordinary output from blastn is good if one want see all the matches.  Depending on further analyses different output results would be necessary. 
+In the plot made in R below. The thicker lines could be a sign of synteny between the assembly and their close relative. But overall the two species are not a very close match as can see. If one would like to look for synteny in a closer relative an option would be to use the same specie but from another strand instead.  
+
+[insert plot]
 
 ## Reads preprocessing: trimming + quality check (beforeand after)
 
