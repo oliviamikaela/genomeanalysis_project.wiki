@@ -19,12 +19,7 @@ The genome fraction is at 98.377 revealing that the assembled genome is very clo
 ## Structural and functional annotation.
 The structural and function annotation was done with the software Prokka. In the result the following features along with their number where reported: 
 
- contigs: 9
- bases: 3153598
- CDS: 3126
- rRNA: 18
- tRNA: 70
- tmRNA: 1
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/annotering_features.PNG)
 
 The number of hypothetical proteins found where 1361. These findings are less reliable than the genes since those have been annotated against a “real” gene. 
 To evaluate the result, one could compare annotation of the assembly to an annotation to the reference genome. Another way is to use another annotation software with the same input. If the result is good, then these two should give more or less the same annotation. To get a better annotation one could also work to get the assembly better as well.  Lastly there exist some softweres to evaluate the annotation, an example of this are BUSCO or BEACON. 
