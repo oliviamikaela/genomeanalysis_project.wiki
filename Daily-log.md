@@ -1,13 +1,13 @@
 **Project part status**
 - Genome assembly 01: DONE
-- Assembly evaluation of the genome: DONE Left: process result
-- Structural and functional annotation: DONE Left: process result 
+- Assembly evaluation of the genome: DONE 
+- Structural and functional annotation: DONE
 - RNA seq preprocessing (trimmomaatic and fastqc) DONE, result ok!
 - Synteny comparison: DONE Left: process result 
--  RNA-seq alignment agains the assembled genome: DONE: Left: process result  
-- Differential expression analysis: Not started
-  - Htqseq: DONE: Left: process result 
-  - dtseq: Script working. Left: Finish up filtering and plots. 
+-  RNA-seq alignment agains the assembled genome: DONE:  
+- Differential expression analysis: DONE
+  - Htqseq: DONE
+  - dtseq: DONE
 
 **06-04-2021**
 - Started project plan 
