@@ -56,6 +56,9 @@ If a sequence has very poor quality so a lot must be removed from it, it would r
 
 
 ## RNA-Seq reads alignment against the assembled genome.
+To align the RNA sequences against the assembly the software BWA was used.  None of the replicas has any QC  failed read indicating that the read quality is good, as previously checked in RNA quality. 
+
+To get the percentage of reads mapping back to contigs was obtained using samtools flagstat. The result can be seen in the table below. The bacteria living in BH are in the first column and the bacteria living in serum are shown in the second column. There are three rows since there where three files for each group. The total percentage for each group is therefore 92.87% for serum and  93.84% for BH. 
 
 
 ## Differential expression analysis between rich medium and heat-inactivated serum conditions.
