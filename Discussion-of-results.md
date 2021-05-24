@@ -34,7 +34,13 @@ In the plot made in R below. The thicker lines could be a sign of synteny betwee
 
 [insert plot]
 
-## Reads preprocessing: trimming + quality check (beforeand after)
+## Reads preprocessing: trimming + quality check (before and after)
+The RNA sequences are already trimmed beforehand. And by doing quality check on the sequences with FastQC it shows that the sequences have a good quality. The plots for both RNA sequences for BH and Serum can be seen below and they all have the bases in the green area. 
+
+[insert FastQC res]
+
+To try doing a trim the software Trimmomatic was used on one sequence, X. The leading and trailing options were changed to 36 instead of 3 to try to see more of a change when running FastQC to measure the quality. This means that if a base had a quality under that value, it would be removed, and the sequence would show up as a shorter sequence. The result show that the quality has not changed so there is no need to trim all sequences before use since they already have good quality. Which was shown previous already. So, in future analyses the original data for the RNA sequences are used. 
+
 
 
 ## RNA-Seq reads alignment against the assembled genome.
