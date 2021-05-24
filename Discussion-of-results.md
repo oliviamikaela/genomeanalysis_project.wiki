@@ -22,7 +22,7 @@ The structural and function annotation was done with the software Prokka. In the
 ![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/annotering_features.PNG)
 
 The number of hypothetical proteins found where 1361. These findings are less reliable than the genes since those have been annotated against a “real” gene. 
-To evaluate the result, one could compare annotation of the assembly to an annotation to the reference genome. Another way is to use another annotation software with the same input. If the result is good, then these two should give more or less the same annotation. To get a better annotation one could also work to get the assembly better as well.  Lastly there exist some softweres to evaluate the annotation, an example of this are BUSCO or BEACON. 
+To evaluate the result, one could compare annotation of the assembly to an annotation to the reference genome. Another way is to use another annotation software with the same input. If the result is good, then these two should give more or less the same annotation. To get a better annotation one could also work to get the assembly better as well.  Lastly there exist some softweres to evaluate the annotation, an example of this are BUSCO (SIB n. d.)  
 
 
 ## Synteny comparison with a closely related genome.
@@ -84,5 +84,6 @@ There must be a significant difference between them and usually one can use a p 
 hbctrainign, n. d., Link: https://hbctraining.github.io/DGE_workshop/lessons/02_DGE_count_normalization.html [23-05-2021]
 
 NCBI taxonomy browser, Link: https://www-ncbi-nlm-nih-gov.ezproxy.its.uu.se/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=1350&lvl=3&keep=1&srchmode=1&unlock  [14-04-2021]
+SIB , n.d., link: https://busco.ezlab.org/busco_userguide.html [19-05-2021]
 
 Zhang X, de Maat V, Guzmán Prieto AM, Prajsnar TK, Bayjanov JR, de Been M, Rogers MRC, Bonten MJM, Mesnage S, Willems RJL, van Schaik W. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics. 2017 Nov 21;18(1):893. doi: 10.1186/s12864-017-4299-9. PMID: 29162049; PMCID: PMC5699109.
