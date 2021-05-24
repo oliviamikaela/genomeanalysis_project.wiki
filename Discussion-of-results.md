@@ -60,6 +60,7 @@ To align the RNA sequences against the assembly the software BWA was used.  None
 
 To get the percentage of reads mapping back to contigs was obtained using samtools flagstat. The result can be seen in the table below. The bacteria living in BH are in the first column and the bacteria living in serum are shown in the second column. There are three rows since there where three files for each group. The total percentage for each group is therefore 92.87% for serum and  93.84% for BH. 
 
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/BWA_contig_mapped.PNG)
 
 ## Differential expression analysis between rich medium and heat-inactivated serum conditions.
 
