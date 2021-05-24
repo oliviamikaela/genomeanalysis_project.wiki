@@ -51,7 +51,9 @@ The RNA sequences are already trimmed beforehand. And by doing quality check on 
 To try doing a trim the software Trimmomatic was used on one sequence, one RNA sequnce from the BH set (number 72). The leading and trailing options were changed to 36 instead of 3 to try to see more of a change when running FastQC to measure the quality. This means that if a base had a quality under that value, it would be removed, and the sequence would show up as a shorter sequence. The result show that the quality has not changed so there is no need to trim all sequences before use since they already have good quality (figure below). Which was shown previous already. So, in future analyses the original data for the RNA sequences are used. 
 
 **FastQC result for trimmed sequnce.**
-![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_after_trim_forward.png)
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_after_trim_forward.PNG)
+
+If a sequence has very poor quality so a lot must be removed from it, it would result in a worse mapping against the assembled genome since the sequences no longer are fully intact and can be matches as thoroughly. In those cases, it might be preferably to redo the RNA sequencing part. 
 
 
 ## RNA-Seq reads alignment against the assembled genome.
