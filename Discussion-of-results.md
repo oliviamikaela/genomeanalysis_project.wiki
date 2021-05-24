@@ -91,7 +91,7 @@ In the figure below are the volcano plot showcased. The red points are the genes
 Similar to the Volcano plot in the MA plot are the significant genes above cut off value shown in blue and below in grey. The first plot is with p<0,05 and log2foldChange>1, the second plot are p value<0,001 and log2FoldChange>1
 
 ![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/deseq_plotMA.png)
-![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/plot_res_p0_001_FC1.png)
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/plotMA_FC1.png.png)
 
 Normalization is used to be able to more accurate compare raw data from different samples with each other. Deseq2, which is used here,  models the normalization inside a Generalized Linear model and does not just use normalised counts. It uses is to be able to compare the gene counts from different samples(hbc training n. d.).
 
