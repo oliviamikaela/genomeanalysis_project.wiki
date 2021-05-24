@@ -72,18 +72,50 @@ After running Htseq the distribution of the gene counts can be seen in the figur
  
 ![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/htseq_counts_per_gene_BH.png)
 ![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/htseq_counts_per_gene_serum.png)
+
 There is not set value for how many counts a gene must be to indicate that the gene is expressed. 
 There must be a significant difference between them and usually one can use a p value to indicate if there exist values to compare with. In genomics however it is more common to use the q value to indicate significance. 
 
 ## Deseq
+The table below show the result for the top 10 most upregulated genes from the Deseq result which had a cut-off value of p value of 0.05 and Log2Fold change at larger than one. The gene name and Product was collected from the structural and functional annotation result by going by the Locus tag and included in the result table for a better understanding. 
+
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/dseq_top10_upregulated.PNG)
+
+In the article they used a q value off 0.001 as cut off value. Here a p value was used instead. A q value accounts for the false discovery rate which a p value does not(Statistics How Two, 2021). When looking at the top upregulated the p value is so low that it should be still is okay to use the pvalue as cut off for this. The Deseq was run a second time this time with a p value <0,001 and a fold change above 1.
+
+In the figure below are the volcano plot showcased. The red points are the genes that are above the cut off values and the black points are below the cut off value. The first plot is with p<0,05 and log2foldChange>1, the second plot are p value<0,001 and log2FoldChange>1. 
+
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/deseq_plot_res_p0.05_FC1.png)
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/plot_res_p0_001_FC1.png)
+
+Similar to the Volcano plot in the MA plot are the significant genes above cut off value shown in blue and below in grey. The first plot is with p<0,05 and log2foldChange>1, the second plot are p value<0,001 and log2FoldChange>1
+
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/deseq_plotMA.png)
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/plot_res_p0_001_FC1.png)
+
+Normalization is used to be able to more accurate compare raw data from different samples with each other. Deseq2, which is used here,  models the normalization inside a Generalized Linear model and does not just use normalised counts. It uses is to be able to compare the gene counts from different samples(hbc training n. d.).
+
+To further improve the result the statistical power could be increased. To do this  one could use more replicates, filter the significant values more and use the q value instead of p value. 
 
 
 # Overall discussion of the end result. 
+In the article (Zhang et al. 2017)  the result they got was that 27.8% of the genes were differently expressed. 
+In the part structural and functional annotation, a total of 3235 genes where found. In the result from Deseq after filtrating the significant genes a total of 1292 genes were found to be differently expressed. This gives a percentage of 39,9%. When instead using the p value off 0,001 as cut off the significant expressed genes are at 1219. This gives a percentage of 37,8 % so it is not that big of a difference. A reason for the difference between the article and this project could have to do with the annotation of genes and the chosen threshold for filtering. In the article they used a cut-off of q <0.001  instead of the p value. 
+
+In the article they found a cluster of genes which has to do with purine synthesis as the most upregulated genes. And as can be seen in the result table from Deseq part 9 of the top ten upregulated genes has to do with purine synthesis. 
+
+In the article the specific mention the genes purL, purH and purD that they found was required for growth in serum upon further analyses of Tn-seq experiments. The same three genes are in the top ten table from the Deseq analysis. 
+
+To conclude the percentage of differently expressed genes were 39,9% or 37,8% in this project compared to the articles 27.8%. In both the article and this project, the most upregulated gene of significance is involved in purine synthesis. 
+
 
 ### References
 hbctrainign, n. d., Link: https://hbctraining.github.io/DGE_workshop/lessons/02_DGE_count_normalization.html [23-05-2021]
 
 NCBI taxonomy browser, Link: https://www-ncbi-nlm-nih-gov.ezproxy.its.uu.se/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=1350&lvl=3&keep=1&srchmode=1&unlock  [14-04-2021]
+
 SIB , n.d., link: https://busco.ezlab.org/busco_userguide.html [19-05-2021]
+
+Statistics How Two, 2021, Link: https://www.statisticshowto.com/q-value/#:~:text=A%20p%2Dvalue%20is%20an,to%20get%20from%20a%20test. [24-05-2021]
 
 Zhang X, de Maat V, Guzmán Prieto AM, Prajsnar TK, Bayjanov JR, de Been M, Rogers MRC, Bonten MJM, Mesnage S, Willems RJL, van Schaik W. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics. 2017 Nov 21;18(1):893. doi: 10.1186/s12864-017-4299-9. PMID: 29162049; PMCID: PMC5699109.
