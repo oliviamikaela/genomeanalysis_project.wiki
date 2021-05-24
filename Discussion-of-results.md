@@ -27,7 +27,7 @@ To evaluate the result, one could compare annotation of the assembly to an annot
 
 ## Synteny comparison with a closely related genome.
 Blastn was done with the genome assembly against a close relative. The specie relative was chosen by looking at the taxonomy browser for a specie close to Enterococcus faecium, the specie Enterococcus faecalis was chosen (NCBI taxonomy browser). 
-Looking at the result from blastn shows several sequence matches ranging between 70 to 100% identity. The e value is 0 which is good since one want to have as low e value as possible. And most of the matches are for contig 1.  A reason for this could be that contig 1 is the longest sequence and therefor will have more matches. 
+Looking at the result from blastn shows several sequence matches ranging between 70 to 100% identity. The e value is 0 which is good since one want to have as low e value as possible. And most of the matches are for contig 1. This is reasonable since we only compare against the other species chromosome . 
 
 Ordinary output from blastn is good if one want see all the matches.  Depending on further analyses different output results would be necessary. 
 In the plot made in R below. The thicker lines could be a sign of synteny between the assembly and their close relative. But overall the two species are not a very close match as can see. If one would like to look for synteny in a closer relative an option would be to use the same specie but from another strand instead.  
@@ -37,9 +37,19 @@ In the plot made in R below. The thicker lines could be a sign of synteny betwee
 ## Reads preprocessing: trimming + quality check (before and after)
 The RNA sequences are already trimmed beforehand. And by doing quality check on the sequences with FastQC it shows that the sequences have a good quality. The plots for both RNA sequences for BH and Serum can be seen below and they all have the bases in the green area. 
 
-[insert FastQC res]
+**FastQc graphs for BH RNA sequnces.** 
+https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_BH_72.PNG
+https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_BH_73.PNG
+https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_BH_74.PNG
+
+**FastQc graphs for serum RNA sequnces.** 
+https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_serum_69.PNG
+https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_serum_70.PNG
+https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/QC_serum_71.PNG
 
 To try doing a trim the software Trimmomatic was used on one sequence, X. The leading and trailing options were changed to 36 instead of 3 to try to see more of a change when running FastQC to measure the quality. This means that if a base had a quality under that value, it would be removed, and the sequence would show up as a shorter sequence. The result show that the quality has not changed so there is no need to trim all sequences before use since they already have good quality. Which was shown previous already. So, in future analyses the original data for the RNA sequences are used. 
+
+**FastQC result for trimmed sequnce. **
 
 
 
