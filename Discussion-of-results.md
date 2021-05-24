@@ -1,6 +1,12 @@
 # Discussion of methods and their individual results 
 
 ## Genome assembly with PacBio reads.
+For the genome assembly the software Canu was used since it is designed for long read sequencing technologies and the raw data was sequenced with Pacbio which is  a long-read sequencing technique. In this analyse there are no need for trimming since the raw data is already trimmed to avoid exceed the memory limit in Uppmax.
+ 
+The result from Canu consists of several different files and in further analyses only the fasta file will be used. When looking at the result there are 9 contigs. In the report (Zhang et al. 2017) they had 7 contigs. One plausible explanation of this is that two of the contigs have accidentally been split into two. Of the nine contigs found there are 4 circular which is the same number as they found in the article. 
+
+In the result the longest contig are at 2775628 bp and the shortest 9787bp which is fairly like the length they reported in the article in which they chromosome had a length of length 2,765,010 and the 6 plasmids lengths between 9.3 kbp and 223.7 kbp. 
+
 
 
 ## Assembly evaluation.
