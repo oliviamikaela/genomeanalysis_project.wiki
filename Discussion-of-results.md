@@ -8,8 +8,12 @@ The result from Canu consists of several different files and in further analyses
 In the result the longest contig are at 2775628 bp and the shortest 9787bp which is fairly like the length they reported in the article in which they chromosome had a length of length 2,765,010 and the 6 plasmids lengths between 9.3 kbp and 223.7 kbp. 
 
 
-
 ## Assembly evaluation.
+To evaluate the assembly the software Quast was used with the same reference genome as they used in the article, E745 Enterococcus faecium. 
+
+The total length of the assembly is 3153598 bp and the reference genome is 3168410bp. When looking at the N50 length for the assembly it is at 2775628bp. The maximum value of the N50 can only be the length of the chromosome. This means that the assembly has successfully assembled the full chromosome in a scaffold. The most common to evaluate an assembly is to look at the N50 or N90 value. But these values do  not say much by just themselves. If the scaffold are not assembled correct then a larger N50 value will not matter. 
+
+The genome fraction is at 98.377 revealing that the assembled genome is very close to the reference genome. One explanation for the differences is that in the article they assembled their genome with Celera assembler, and this project used Canu. Since different assembler works differently so they will yield at least some differences in the results. 
 
 
 ## Structural and functional annotation.
