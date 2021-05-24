@@ -62,6 +62,10 @@ To get the percentage of reads mapping back to contigs was obtained using samtoo
 
 ![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/BWA_contig_mapped.PNG)
 
+To investigate the percentage of reads mapping to genes samtools stats was used on all six files from the BWA output and so finding the total number of reads for each replicate. Then looking at the bottom of the result file from Htseq the number of reads not mapped to any read could be found. Dividing this by the total number of reads gives the percentage of reads not mapped to genes. To get the percentage mapped to genes its one minus the percentage not mapped to genes. The percentages for the two groups can be seen in the table below. 
+
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/BWA_reads_mapped_genes.PNG)
+
 ## Differential expression analysis between rich medium and heat-inactivated serum conditions.
 
 
