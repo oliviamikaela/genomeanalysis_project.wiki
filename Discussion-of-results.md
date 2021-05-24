@@ -70,8 +70,12 @@ To investigate the percentage of reads mapping to genes samtools stats was used 
 ## Htseq 
 After running Htseq the distribution of the gene counts can be seen in the figures below, one for BH and one for serum. The different colours in the graphs distinguish between the replicas. The bottom is very clustered since the most of the genes have a count of zero. For the ones that are a bit spread out there is clear to see that each cluster comes in three, one count from each replica. Indicating that the different replicas are very close to each other. The plots vary between each other for example in gene number around 1400.
  
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/htseq_counts_per_gene_BH.png)
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/htseq_counts_per_gene_serum.png)
 There is not set value for how many counts a gene must be to indicate that the gene is expressed. 
 There must be a significant difference between them and usually one can use a p value to indicate if there exist values to compare with. In genomics however it is more common to use the q value to indicate significance. 
+
+## Deseq
 
 
 # Overall discussion of the end result. 
