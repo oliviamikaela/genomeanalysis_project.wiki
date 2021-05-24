@@ -32,7 +32,7 @@ Looking at the result from blastn shows several sequence matches ranging between
 Ordinary output from blastn is good if one want see all the matches.  Depending on further analyses different output results would be necessary. 
 In the plot made in R below. The thicker lines could be a sign of synteny between the assembly and their close relative. But overall the two species are not a very close match as can see. If one would like to look for synteny in a closer relative an option would be to use the same specie but from another strand instead.  
 
-![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/synteny.PNG)
+![](https://github.com/oliviamikaela/genomeanalysis_project/blob/main/Graphs/synteny.png)
 
 ## Reads preprocessing: trimming + quality check (before and after)
 The RNA sequences are already trimmed beforehand. And by doing quality check on the sequences with FastQC it shows that the sequences have a good quality. The plots for both RNA sequences for BH and Serum can be seen below and they all have the bases in the green area. The figures show the pass 1 sequnces for every RNA sequnce. 
